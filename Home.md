@@ -14,7 +14,7 @@
 [socketinstall]: https://github.com/Crusima/Network.Socket/blob/master/Network.Socket.min.js
 [villagerepo]: https://github.com/Crusima/Interface.VillageInfo
 [villageinstall]: https://github.com/Crusima/Interface.VillageInfo/blob/master/Interface.VillageInfo.min.js
-[playerrepo] https://github.com/Crusima/Interface.PlayerInfo
+[playerrepo]: https://github.com/Crusima/Interface.PlayerInfo
 [playerinstall]: https://github.com/Crusima/Interface.PlayerInfo/blob/master/Interface.PlayerInfo.min.js
 [refrepo]: https://github.com/Crusima/Example.Module
 [refinstall]: https://github.com/Crusima/Example.Module/blob/master/Example.min.js
