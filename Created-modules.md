@@ -9,3 +9,7 @@
 [villageinstall]: https://github.com/Crusima/Interface.VillageInfo/blob/master/Interface.VillageInfo.min.js
 [playerinstall]: https://github.com/Crusima/Interface.PlayerInfo/blob/master/Interface.PlayerInfo.min.js
 [refinstall]: https://github.com/Crusima/Example.Module/blob/master/Example.min.js
+
+## 3rd party modules
+
+*none*
